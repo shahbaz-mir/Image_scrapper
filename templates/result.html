@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scraped Images</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Results for "{{ query }}"</h1>
+    <div class="gallery">
+      {% for img in images %}
+        <div class="card">
+          <img src="{{ img }}" alt="Image result">
+        </div>
+      {% endfor %}
+    </div>
+    <a href="/" class="back-btn">← Back to Search</a>
+  </div>
+</body>
+</html>
